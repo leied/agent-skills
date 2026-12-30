@@ -6,12 +6,12 @@ Every skill is a symlink into a pinned upstream git submodule under `vendor/`.
 
 | Submodule | Upstream | Commit | License |
 |---|---|---|---|
-| `vendor/superpowers` | https://github.com/obra/superpowers.git | `22f0b463e7a5e579904dd6211a520321035526f7` | MIT |
-| `vendor/trailofbits` | https://github.com/trailofbits/skills.git | `149d7b21f4067765b82e67029730b42d228ef4b4` | CC-BY-SA-4.0 |
-| `vendor/cloudflare` | https://github.com/cloudflare/skills.git | `47dfc2ce969bf62acf8bc231198ade4bb02712e0` | Apache-2.0 |
-| `vendor/ponytail` | https://github.com/DietrichGebert/ponytail.git | `96608e078b2d5ea607c5c3b8b5a54d1c1fba6846` | MIT |
-| `vendor/anthropic` | https://github.com/anthropics/skills.git | `e4bb5d960d87126ff3b3a8af1a104b7db67560ba` | Apache-2.0 (LICENSE.txt in skill) |
-| `vendor/impeccable` | https://github.com/pbakaus/impeccable.git | `b49177d32788f2dc585c42831d845dacf1ebed2c` | Apache-2.0 |
+| `vendor/superpowers` | https://github.com/obra/superpowers.git | `522986dabe61efd8bee711a6ffe30df679cf6195` | MIT |
+| `vendor/trailofbits` | https://github.com/trailofbits/skills.git | `c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5` | CC-BY-SA-4.0 |
+| `vendor/cloudflare` | https://github.com/cloudflare/skills.git | `632f781b4a1f889050af7dbf70e83375135ba1ad` | Apache-2.0 |
+| `vendor/ponytail` | https://github.com/DietrichGebert/ponytail.git | `c01848810e995f356b91dfcf5d1d24fa8c5dda67` | MIT |
+| `vendor/anthropic` | https://github.com/anthropics/skills.git | `719bc4d770751e89b8937629f83a2f87bcdef070` | Apache-2.0 (LICENSE.txt in skill) |
+| `vendor/impeccable` | https://github.com/pbakaus/impeccable.git | `98b3a9d307d5e2477bac5fba66b557c8728bf3ad` | Apache-2.0 |
 
 ## Exposed skills (allowlist)
 

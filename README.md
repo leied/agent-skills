@@ -1,0 +1,65 @@
+# agent skills
+
+Submodule-based source of truth for the skills installed across all agents on this machine.
+Formerly the static `~/Skills` package (pinned 2026-11-20); now `~/Skills` is a symlink to
+`~/Projects/skills`.
+
+## Layout
+
+```
+vendor/                 pinned upstream git submodules (see MANIFEST.md)
+  superpowers/          obra/superpowers
+  trailofbits/          trailofbits/skills
+  cloudflare/           cloudflare/skills
+  ponytail/             DietrichGebert/ponytail
+  anthropic/            anthropics/skills
+  impeccable/           pbakaus/impeccable (partial + sparse: skill dirs only)
+skills/<name>           relative symlinks -> vendor/... (the allowlist agents see)
+impeccable/<agent>/     per-agent impeccable builds -> vendor/impeccable
+install.fish            idempotent symlink fan-out into all agent dirs
+scripts/bootstrap.sh    fetch all pinned submodules (sparse for impeccable)
+```
+
+## Fresh machine / devbox
+
+```bash
+git clone <private-remote> ~/Projects/skills
+cd ~/Projects/skills
+scripts/bootstrap.sh
+fish install.fish
+```
+
+Then restart the agents. `install.fish` links into `~/.agents/skills` (Codex/pi),
+`~/.claude/skills`, `~/.config/opencode/skills`, `~/.cursor/skills`, `~/.copilot/skills`,
+and `~/.hermes/skills`. It never overwrites a real directory; remove existing copies
+(or move them to `.trash`) before rerunning if you want them replaced by symlinks.
+
+## Updating
+
+One submodule per **upstream repo** (6 total), not one per skill — a single upstream repo
+publishes many skill folders and carries its own scripts, licenses and history.
+
+Pinned to the audited commits in `MANIFEST.md`. To bump a source deliberately:
+
+```bash
+git -C vendor/<name> fetch
+git -C vendor/<name> checkout <new-sha>
+git add vendor/<name>        # records the new gitlink
+# inspect diff, re-run audit scan, then:
+git commit -m "bump <name> skills"
+fish install.fish
+```
+
+Avoid `git submodule update --remote`: it jumps to upstream HEAD unreviewed and can pull
+new hooks/scripts/instructions. If you do use it, review `git diff` in the submodule and
+re-run the prompt-injection/hidden-content scan before committing.
+
+## Security notes
+
+- Only `skills/*` symlinks are agent-visible; everything else in the submodules is inert.
+- Impeccable telemetry is off via `~/.impeccable/config.json`; do not run `impeccable login`
+  (it uploads DESIGN.md/reports by default). Its engine binary downloads per-OS into
+  `~/.impeccable/bin` with checksum verification — don't sync that directory between machines.
+- `modal` is CLI-managed (`modal skills update --global`), not in this repo.
+- Never sync agent state (`~/.claude`, `~/.codex`, `~/.config/opencode/opencode.json`, auth
+  tokens, history, memories) — only this repo.

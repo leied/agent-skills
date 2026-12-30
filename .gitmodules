@@ -1,0 +1,18 @@
+[submodule "vendor/superpowers"]
+	path = vendor/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "vendor/trailofbits"]
+	path = vendor/trailofbits
+	url = https://github.com/trailofbits/skills.git
+[submodule "vendor/cloudflare"]
+	path = vendor/cloudflare
+	url = https://github.com/cloudflare/skills.git
+[submodule "vendor/ponytail"]
+	path = vendor/ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+[submodule "vendor/anthropic"]
+	path = vendor/anthropic
+	url = https://github.com/anthropics/skills.git
+[submodule "vendor/impeccable"]
+	path = vendor/impeccable
+	url = https://github.com/pbakaus/impeccable.git

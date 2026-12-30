@@ -1,17 +1,4 @@
-# License scope
-
-This repository's original project files—its configuration, scripts, symlinks,
-documentation, and manifest—are licensed under the MIT License, whose full terms
-follow below. The same terms are also available in [MIT-LICENSE](MIT-LICENSE).
-
-The `vendor/` directories are third-party git submodules and are not covered by
-this repository's MIT license. They retain their own upstream licenses and
-copyright notices. License copies for those submodules are documented in
-`MANIFEST.md` and/or the `licenses/` directory.
-
-Nothing in this repository overrides or replaces a submodule's upstream license.
-
-## MIT License
+MIT License
 
 Copyright (c) 2026 leied
 
@@ -32,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+# Repository license scope
+
+This MIT grant applies to this repository's original project files: its
+configuration, scripts, symlinks, documentation, and manifest. The same terms
+are also available in [MIT-LICENSE](MIT-LICENSE).
+
+The `vendor/` directories are third-party git submodules and are not covered by
+this repository's MIT license. They retain their own upstream licenses and
+copyright notices. License copies for those submodules are documented in
+`MANIFEST.md` and/or the `licenses/` directory.
+
+Nothing in this repository overrides or replaces a submodule's upstream license.

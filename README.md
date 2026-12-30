@@ -40,7 +40,21 @@ and `~/.hermes/skills`. It never overwrites a real directory; remove existing co
 One submodule per **upstream repo** (6 total), not one per skill — a single upstream repo
 publishes many skill folders and carries its own scripts, licenses and history.
 
-Pinned to the audited commits in `MANIFEST.md`. To bump a source deliberately:
+Pinned to the audited commits in `MANIFEST.md`. Check for upstream drift with:
+
+```bash
+scripts/check-updates.sh   # exit 1 if any vendor is behind upstream HEAD
+```
+
+To bump a source deliberately (review the log/diff stat at the prompt):
+
+```bash
+scripts/bump.sh cloudflare           # or: scripts/bump.sh --yes cloudflare
+```
+
+`bump.sh` fetches upstream HEAD, prints the new commits and changed files, and only then
+commits; it also updates the commit column in `MANIFEST.md` and reruns `fish install.fish`.
+The equivalent manual procedure is:
 
 ```bash
 git -C vendor/<name> fetch

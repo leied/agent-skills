@@ -4,6 +4,7 @@
 # Layout after running:
 #   ~/.agents/skills/<name>          -> <pkg>/skills/<name>
 #   ~/.claude/skills/<name>          -> ~/.agents/skills/<name>
+#   ~/.codex/skills/<name>           -> ~/.agents/skills/<name>  (.system untouched)
 #   ~/.config/opencode/skills/<name> -> ~/.agents/skills/<name>
 #   ~/.cursor/skills/<name>          -> ~/.agents/skills/<name>
 #   ~/.copilot/skills/<name>         -> ~/.agents/skills/<name>
@@ -17,7 +18,7 @@ set -l pkg (realpath (status dirname))
 set -l shared ~/.agents/skills
 set -l hermes_home ~/.hermes
 set -q HERMES_HOME; and set hermes_home $HERMES_HOME
-set -l fanout ~/.claude/skills ~/.config/opencode/skills ~/.cursor/skills ~/.copilot/skills $hermes_home/skills
+set -l fanout ~/.claude/skills ~/.codex/skills ~/.config/opencode/skills ~/.cursor/skills ~/.copilot/skills $hermes_home/skills
 
 function _link -a src dest
     if test -L $dest

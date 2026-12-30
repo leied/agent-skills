@@ -51,6 +51,8 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `ponytail-gain` | ponytail | `skills/ponytail-gain` |
 | `ponytail-help` | ponytail | `skills/ponytail-help` |
 | `ponytail-review` | ponytail | `skills/ponytail-review` |
+| `ponytail-task-to-pr` | ponytail | `skills/ponytail-task-to-pr` |
+| `programmable-flow-protection` | cloudflare | `skills/programmable-flow-protection` |
 | `receiving-code-review` | superpowers | `skills/receiving-code-review` |
 | `requesting-code-review` | superpowers | `skills/requesting-code-review` |
 | `sandbox-migrate-to-next` | cloudflare | `skills/sandbox-migrate-to-next` |

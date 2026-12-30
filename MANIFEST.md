@@ -12,6 +12,7 @@ Every skill is a symlink into a pinned upstream git submodule under `vendor/`.
 | `vendor/ponytail` | https://github.com/DietrichGebert/ponytail.git | `c01848810e995f356b91dfcf5d1d24fa8c5dda67` | MIT |
 | `vendor/anthropic` | https://github.com/anthropics/skills.git | `719bc4d770751e89b8937629f83a2f87bcdef070` | Apache-2.0 (LICENSE.txt in skill) |
 | `vendor/impeccable` | https://github.com/pbakaus/impeccable.git | `98b3a9d307d5e2477bac5fba66b557c8728bf3ad` | Apache-2.0 |
+| `vendor/floorisground` | https://github.com/FloorIsGround/skills.git | `a029775dc2cd0ea324bac48be0fe52b046f60410` | MIT |
 
 ## Exposed skills (allowlist)
 
@@ -32,6 +33,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `cloudflare-one` | cloudflare | `skills/cloudflare-one` |
 | `cloudflare-one-migrations` | cloudflare | `skills/cloudflare-one-migrations` |
 | `codeql` | trailofbits | `plugins/static-analysis/skills/codeql` |
+| `colab-training-operations` | floorisground | `colab-training-operations` |
 | `diagnosing-superpowers` | superpowers | `skills/diagnosing-superpowers` |
 | `differential-review` | trailofbits | `plugins/differential-review/skills/differential-review` |
 | `dispatching-parallel-agents` | superpowers | `skills/dispatching-parallel-agents` |

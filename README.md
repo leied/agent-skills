@@ -14,6 +14,7 @@ vendor/                 pinned upstream git submodules (see MANIFEST.md)
   ponytail/             DietrichGebert/ponytail
   anthropic/            anthropics/skills
   impeccable/           pbakaus/impeccable (partial + sparse: skill dirs only)
+  floorisground/        FloorIsGround/skills (allowlist: colab-training-operations)
 skills/<name>           relative symlinks -> vendor/... (the allowlist agents see)
 impeccable/<agent>/     per-agent impeccable builds -> vendor/impeccable
 install.fish            idempotent symlink fan-out into all agent dirs

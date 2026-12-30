@@ -16,3 +16,6 @@
 [submodule "vendor/impeccable"]
 	path = vendor/impeccable
 	url = https://github.com/pbakaus/impeccable.git
+[submodule "vendor/floorisground"]
+	path = vendor/floorisground
+	url = https://github.com/FloorIsGround/skills.git

@@ -15,6 +15,7 @@ vendor/                 pinned upstream git submodules (see MANIFEST.md)
   anthropic/            anthropics/skills
   impeccable/           pbakaus/impeccable (partial + sparse: skill dirs only)
   floorisground/        FloorIsGround/skills (allowlist: colab-training-operations)
+  just-my-skills/       Master0fFate/just-my-skills (allowlist: see MANIFEST.md)
 skills/<name>           relative symlinks -> vendor/... (the allowlist agents see)
 impeccable/<agent>/     per-agent impeccable builds -> vendor/impeccable
 install.fish            idempotent symlink fan-out into all agent dirs
@@ -37,7 +38,7 @@ and `~/.hermes/skills`. It never overwrites a real directory; remove existing co
 
 ## Updating
 
-One submodule per **upstream repo** (6 total), not one per skill — a single upstream repo
+One submodule per **upstream repo** (8 total), not one per skill — a single upstream repo
 publishes many skill folders and carries its own scripts, licenses and history.
 
 Pinned to the audited commits in `MANIFEST.md`. Check for upstream drift with:
@@ -75,6 +76,8 @@ re-run the prompt-injection/hidden-content scan before committing.
 - Impeccable telemetry is off via `~/.impeccable/config.json`; do not run `impeccable login`
   (it uploads DESIGN.md/reports by default). Its engine binary downloads per-OS into
   `~/.impeccable/bin` with checksum verification — don't sync that directory between machines.
+- `music-video` (just-my-skills) ships optional local Python helpers (`assets/analyze.py` uses librosa/numpy; `assets/words.py` downloads and runs `openai/whisper-large-v3-turbo` via transformers). Neither runs on install; review before running and ask before large model downloads. Its `examples/` include song-specific references (title "Been Alone Until You" by prlxx) and are historical examples, not reusable assets.
+- `just-my-skills` is MIT; only the allowlisted skills are linked (`retrofit`, `calibrate-how-we-work`, `uncluttered-design`, `explain`, `deep-work`, `music-video`). Some unlinked skills in that upstream carry third-party/visual-reference material outside MIT (Humanizer, Design With Intent, Bethesda frame, Fate UI screenshot) — do not expose those without re-reviewing licensing.
 - `modal` is CLI-managed (`modal skills update --global`), not in this repo.
 - Never sync agent state (`~/.claude`, `~/.codex`, `~/.config/opencode/opencode.json`, auth
   tokens, history, memories) — only this repo.

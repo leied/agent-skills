@@ -13,6 +13,7 @@ Every skill is a symlink into a pinned upstream git submodule under `vendor/`.
 | `vendor/anthropic` | https://github.com/anthropics/skills.git | `719bc4d770751e89b8937629f83a2f87bcdef070` | Apache-2.0 (LICENSE.txt in skill) |
 | `vendor/impeccable` | https://github.com/pbakaus/impeccable.git | `98b3a9d307d5e2477bac5fba66b557c8728bf3ad` | Apache-2.0 |
 | `vendor/floorisground` | https://github.com/FloorIsGround/skills.git | `a029775dc2cd0ea324bac48be0fe52b046f60410` | MIT |
+| `vendor/just-my-skills` | https://github.com/Master0fFate/just-my-skills.git | `476ddaf66255aee0b2e9ae0a82a6c13787ffaa6b` | MIT (allowlist; some upstream design-system visual references excluded) |
 
 ## Exposed skills (allowlist)
 
@@ -26,6 +27,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `basin` | cloudflare | `skills/basin` |
 | `brainstorming` | superpowers | `skills/brainstorming` |
 | `burpsuite-project-parser` | trailofbits | `plugins/burpsuite-project-parser/skills/burpsuite-project-parser` |
+| `calibrate-how-we-work` | just-my-skills | `skills/calibrate-how-we-work` |
 | `cf-cli` | cloudflare | `skills/cf-cli` |
 | `cloudflare` | cloudflare | `skills/cloudflare` |
 | `cloudflare-app-bootstrap` | cloudflare | `skills/cloudflare-app-bootstrap` |
@@ -34,11 +36,13 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `cloudflare-one-migrations` | cloudflare | `skills/cloudflare-one-migrations` |
 | `codeql` | trailofbits | `plugins/static-analysis/skills/codeql` |
 | `colab-training-operations` | floorisground | `colab-training-operations` |
+| `deep-work` | just-my-skills | `skills/deep-work` |
 | `diagnosing-superpowers` | superpowers | `skills/diagnosing-superpowers` |
 | `differential-review` | trailofbits | `plugins/differential-review/skills/differential-review` |
 | `dispatching-parallel-agents` | superpowers | `skills/dispatching-parallel-agents` |
 | `durable-objects` | cloudflare | `skills/durable-objects` |
 | `executing-plans` | superpowers | `skills/executing-plans` |
+| `explain` | just-my-skills | `skills/explain` |
 | `finishing-a-development-branch` | superpowers | `skills/finishing-a-development-branch` |
 | `flagship` | cloudflare | `skills/flagship` |
 | `fp-check` | trailofbits | `plugins/fp-check/skills/fp-check` |
@@ -46,6 +50,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `gateway-workers` | cloudflare | `skills/gateway-workers` |
 | `k2` | cloudflare | `skills/k2` |
 | `modern-python` | trailofbits | `plugins/modern-python/skills/modern-python` |
+| `music-video` | just-my-skills | `skills/music-video` |
 | `nextjs-on-cloudflare` | cloudflare | `skills/nextjs-on-cloudflare` |
 | `ponytail` | ponytail | `skills/ponytail` |
 | `ponytail-audit` | ponytail | `skills/ponytail-audit` |
@@ -57,6 +62,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `programmable-flow-protection` | cloudflare | `skills/programmable-flow-protection` |
 | `receiving-code-review` | superpowers | `skills/receiving-code-review` |
 | `requesting-code-review` | superpowers | `skills/requesting-code-review` |
+| `retrofit` | just-my-skills | `skills/retrofit` |
 | `sandbox-migrate-to-next` | cloudflare | `skills/sandbox-migrate-to-next` |
 | `sandbox-next` | cloudflare | `skills/sandbox-next` |
 | `sandbox-stable` | cloudflare | `skills/sandbox-stable` |
@@ -68,6 +74,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `systematic-debugging` | superpowers | `skills/systematic-debugging` |
 | `test-driven-development` | superpowers | `skills/test-driven-development` |
 | `turnstile-spin` | cloudflare | `skills/turnstile-spin` |
+| `uncluttered-design` | just-my-skills | `skills/uncluttered-design` |
 | `using-git-worktrees` | superpowers | `skills/using-git-worktrees` |
 | `using-superpowers` | superpowers | `skills/using-superpowers` |
 | `variant-analysis` | trailofbits | `plugins/variant-analysis/skills/variant-analysis` |

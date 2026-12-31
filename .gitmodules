@@ -19,3 +19,6 @@
 [submodule "vendor/floorisground"]
 	path = vendor/floorisground
 	url = https://github.com/FloorIsGround/skills.git
+[submodule "vendor/just-my-skills"]
+	path = vendor/just-my-skills
+	url = https://github.com/Master0fFate/just-my-skills.git

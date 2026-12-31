@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 git submodule update --init --recursive \
-  vendor/superpowers vendor/trailofbits vendor/cloudflare vendor/ponytail vendor/anthropic vendor/floorisground
+  vendor/superpowers vendor/trailofbits vendor/cloudflare vendor/ponytail vendor/anthropic vendor/floorisground vendor/just-my-skills
 
 if [ ! -f vendor/impeccable/.git ] && [ ! -d .git/modules/vendor/impeccable ]; then
   sha=$(git ls-tree HEAD vendor/impeccable | awk '{print $3}')

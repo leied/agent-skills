@@ -22,3 +22,9 @@
 [submodule "vendor/just-my-skills"]
 	path = vendor/just-my-skills
 	url = https://github.com/Master0fFate/just-my-skills.git
+[submodule "vendor/neon"]
+	path = vendor/neon
+	url = https://github.com/neondatabase/agent-skills.git
+[submodule "vendor/modal"]
+	path = vendor/modal
+	url = https://github.com/modal-labs/modal-client.git

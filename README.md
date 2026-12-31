@@ -16,6 +16,9 @@ vendor/                 pinned upstream git submodules (see MANIFEST.md)
   impeccable/           pbakaus/impeccable (partial + sparse: skill dirs only)
   floorisground/        FloorIsGround/skills (allowlist: colab-training-operations)
   just-my-skills/       Master0fFate/just-my-skills (allowlist: see MANIFEST.md)
+  neon/                 neondatabase/agent-skills (allowlist: neon, neon-postgres)
+  modal/                modal-labs/modal-client (skill: py/modal/skills/modal)
+  edlei/                self-authored local skills (sabotage-audit)
 skills/<name>           relative symlinks -> vendor/... (the allowlist agents see)
 impeccable/<agent>/     per-agent impeccable builds -> vendor/impeccable
 install.fish            idempotent symlink fan-out into all agent dirs
@@ -78,6 +81,6 @@ re-run the prompt-injection/hidden-content scan before committing.
   `~/.impeccable/bin` with checksum verification — don't sync that directory between machines.
 - `music-video` (just-my-skills) ships optional local Python helpers (`assets/analyze.py` uses librosa/numpy; `assets/words.py` downloads and runs `openai/whisper-large-v3-turbo` via transformers). Neither runs on install; review before running and ask before large model downloads. Its `examples/` include song-specific references (title "Been Alone Until You" by prlxx) and are historical examples, not reusable assets.
 - `just-my-skills` is MIT; only the allowlisted skills are linked (`retrofit`, `calibrate-how-we-work`, `uncluttered-design`, `explain`, `deep-work`, `music-video`). Some unlinked skills in that upstream carry third-party/visual-reference material outside MIT (Humanizer, Design With Intent, Bethesda frame, Fate UI screenshot) — do not expose those without re-reviewing licensing.
-- `modal` is CLI-managed (`modal skills update --global`), not in this repo.
+- `modal` is pinned from `modal-labs/modal-client` as the `modal` skill. The repo exposes the upstream `SKILL.md`; the Modal CLI separately generates local docs/references. `install.fish` skips an existing real directory at `~/.agents/skills/modal` rather than replacing it; move that directory to `.trash` if you want the repo symlink instead.
 - Never sync agent state (`~/.claude`, `~/.codex`, `~/.config/opencode/opencode.json`, auth
   tokens, history, memories) — only this repo.

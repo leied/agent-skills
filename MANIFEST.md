@@ -1,6 +1,6 @@
 # Manifest
 
-Every skill is a symlink into a pinned upstream git submodule under `vendor/`.
+Every skill is a symlink into a pinned upstream git submodule under `vendor/`, except self-authored skills under the local `vendor/edlei` directory.
 
 ## Submodules
 
@@ -14,6 +14,16 @@ Every skill is a symlink into a pinned upstream git submodule under `vendor/`.
 | `vendor/impeccable` | https://github.com/pbakaus/impeccable.git | `98b3a9d307d5e2477bac5fba66b557c8728bf3ad` | Apache-2.0 |
 | `vendor/floorisground` | https://github.com/FloorIsGround/skills.git | `a029775dc2cd0ea324bac48be0fe52b046f60410` | MIT |
 | `vendor/just-my-skills` | https://github.com/Master0fFate/just-my-skills.git | `476ddaf66255aee0b2e9ae0a82a6c13787ffaa6b` | MIT (allowlist; some upstream design-system visual references excluded) |
+| `vendor/neon` | https://github.com/neondatabase/agent-skills.git | `dcc3b0c4e225212f363651e639aa829a4df96bfa` | Apache-2.0 |
+| `vendor/modal` | https://github.com/modal-labs/modal-client.git | `50a6fc4f7aa80be9bbbda254e76ab8fa8821796c` | Apache-2.0 |
+
+## Local vendor
+
+Self-authored skills live in `vendor/edlei` in this repo (not an upstream submodule).
+
+| Vendor | Author | License |
+|---|---|---|
+| `vendor/edlei` | edlei | MIT (`vendor/edlei/LICENSE`) |
 
 ## Exposed skills (allowlist)
 
@@ -49,8 +59,11 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `frameworks-on-cloudflare` | cloudflare | `skills/frameworks-on-cloudflare` |
 | `gateway-workers` | cloudflare | `skills/gateway-workers` |
 | `k2` | cloudflare | `skills/k2` |
+| `modal` | modal | `py/modal/skills/modal` |
 | `modern-python` | trailofbits | `plugins/modern-python/skills/modern-python` |
 | `music-video` | just-my-skills | `skills/music-video` |
+| `neon` | neon | `skills/neon` |
+| `neon-postgres` | neon | `skills/neon-postgres` |
 | `nextjs-on-cloudflare` | cloudflare | `skills/nextjs-on-cloudflare` |
 | `ponytail` | ponytail | `skills/ponytail` |
 | `ponytail-audit` | ponytail | `skills/ponytail-audit` |
@@ -63,6 +76,7 @@ and scripts that are intentionally **not** linked; add a symlink + review before
 | `receiving-code-review` | superpowers | `skills/receiving-code-review` |
 | `requesting-code-review` | superpowers | `skills/requesting-code-review` |
 | `retrofit` | just-my-skills | `skills/retrofit` |
+| `sabotage-audit` | edlei | `skills/sabotage-audit` |
 | `sandbox-migrate-to-next` | cloudflare | `skills/sandbox-migrate-to-next` |
 | `sandbox-next` | cloudflare | `skills/sandbox-next` |
 | `sandbox-stable` | cloudflare | `skills/sandbox-stable` |
